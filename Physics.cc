@@ -89,7 +89,9 @@ void Snake::SK_Move(Environment &Env) {
             // wall check
             if (newX <= 0 || newX >= Env.width - 1 ||
                 newY <= 0 || newY >= Env.height - 1) {
-                    std::cout<<"\nGame Over";
+                    system("cls");
+                    std::cout<<"\nGame Over\n";
+                    std::cout<<"Score: "<<score;
                 break;   
             }
 

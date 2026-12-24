@@ -14,8 +14,8 @@ int main(void) {
     Environment Env;
     Snake sk;
 
-        Env.Env_Create();
-        Env.Env_ball();
-        sk.Sk_Draw(Env,0);
-        sk.SK_Move(Env);
+    Env.Env_Create();
+    Env.Env_ball();
+    sk.Sk_Draw(Env,0);
+    sk.SK_Move(Env);
 }
